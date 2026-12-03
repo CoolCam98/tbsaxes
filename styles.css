@@ -1201,6 +1201,14 @@ body::before {
   gap: 16px;
 }
 
+.footer-bottom .footer-credit {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+.footer-bottom .footer-credit:hover { color: var(--cream, #fff); }
+
 /* ========== RESPONSIVE — 960px ========== */
 /* Switch to the mobile nav earlier than the general layout breakpoint below —
    six nav items need more horizontal room than 960px leaves on the way down
